@@ -2,7 +2,7 @@
 
 Be aware that sched-ext is a rapidly evolving ecosystem, so the resources listed here might be slightly outdated.
 
-The ground truth is in the code and the [kernel.org documentation](https://www.kernel.org/doc/html/next/scheduler/sched-ext.html).
+The ground truth is in the [code](https://github.com/torvalds/linux/blob/master/kernel/sched/ext.c) and the [kernel.org documentation](https://www.kernel.org/doc/html/next/scheduler/sched-ext.html).
 
 Blogs
 -----
