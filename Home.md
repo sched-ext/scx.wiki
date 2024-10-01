@@ -23,9 +23,13 @@ Talk Recordings
 
 There are a few talk recordings (and one podcast episode) on sched-ext. You can find them all in the [Sched-Ext YouTube playlist](https://www.youtube.com/playlist?list=PLLLT4NxU7U1TnhgFH6k57iKjRu6CXJ3yB). The following is a selection of the most notable videos:
 
-### [sched ext - David Vernet (2023)](https://www.youtube.com/watch?v=MXejs4KGAro&list=PLLLT4NxU7U1TnhgFH6k57iKjRu6CXJ3yB&index=1)
+### David Vernet
 
-A talk at the LSFMM+BPF Summit 2023 that gives an overview on sched-ext. Another introduction to sched-ext by David Vernet can be found in the _Tech Over Tea_ podcast episode [Linux Kernel Scheduler Developer | David Vernet](https://www.youtube.com/watch?v=Ta0imAIz31M&list=PLLLT4NxU7U1TnhgFH6k57iKjRu6CXJ3yB&index=5).
+David Vernet gives a lot of talks on sched-ext, this is a collection:
+
+- [Scheduling with superpowers: Using sched_ext to get big perf gains](https://www.youtube.com/watch?v=Cy7-oqdcUCs) (2024) at Kernel Recipes 2024
+- [sched ext - David Vernet](https://www.youtube.com/watch?v=MXejs4KGAro&list=PLLLT4NxU7U1TnhgFH6k57iKjRu6CXJ3yB&index=1) (2023) at LSFMM+BPF Summit 2023
+- _Tech Over Tea_ podcast episode [Linux Kernel Scheduler Developer | David Vernet](https://www.youtube.com/watch?v=Ta0imAIz31M&list=PLLLT4NxU7U1TnhgFH6k57iKjRu6CXJ3yB&index=5)
 
 ### [LSFMM+BPF Summit 2024](https://events.linuxfoundation.org/archive/2024/lsfmmbpf/) 
 The recent _Linux Storage, Filesystem, MM & BPF Summit_ also had two talks on sched-ext, giving an update to the previous talk by David Vernet:
