@@ -1,4 +1,4 @@
-[sched_ext](https://github.com/sched-ext/scx) is a Linux kernel feature that implements kernel thread schedulers in BPF and dynamically loads them. This wiki contains helpful information on this technology and schedulers implemented with it. Feel free to come to the `#docs` channel in [slack](ttps://schedextworkspace.slack.com)[ttps://schedextworkspace.slack.com](https://join.slack.com/t/schedextworkspace/shared_invite/zt-24c4on3sk-sHlozdLfCZBODfwU6t6dbw) to share your own.
+[sched_ext](https://github.com/sched-ext/scx) is a Linux kernel feature that implements kernel thread schedulers in BPF and dynamically loads them. This wiki contains helpful information on this technology and schedulers implemented with it. Feel free to come to the `#docs` channel in [slack](https://join.slack.com/t/schedextworkspace/shared_invite/zt-24c4on3sk-sHlozdLfCZBODfwU6t6dbw) to share your own.
 
 Be aware that sched-ext is a rapidly evolving ecosystem, so the resources listed here might be slightly outdated.
 
@@ -29,6 +29,7 @@ David Vernet gives a lot of talks on sched-ext, this is a collection:
 
 - [Scheduling with superpowers: Using sched_ext to get big perf gains](https://www.youtube.com/watch?v=Cy7-oqdcUCs) (2024) at Kernel Recipes 2024
 - [sched ext - David Vernet](https://www.youtube.com/watch?v=MXejs4KGAro&list=PLLLT4NxU7U1TnhgFH6k57iKjRu6CXJ3yB&index=1) (2023) at LSFMM+BPF Summit 2023
+- [sched_ext: pluggable scheduling in the Linux kernel](https://www.youtube.com/watch?v=8kAcnNVSAdI) (2023) at Kernel Recipes 2023
 - _Tech Over Tea_ podcast episode [Linux Kernel Scheduler Developer | David Vernet](https://www.youtube.com/watch?v=Ta0imAIz31M&list=PLLLT4NxU7U1TnhgFH6k57iKjRu6CXJ3yB&index=5)
 
 ### [LSFMM+BPF Summit 2024](https://events.linuxfoundation.org/archive/2024/lsfmmbpf/) 
