@@ -49,6 +49,6 @@ tl;dr -- get and run geekbench, with and without layered.
 
 Here are a couple of plots of me testing this w/ and w/o layered:
 
-https://browser.geekbench.com/v6/cpu/compare/10603787?baseline=10603669
+single socket: https://browser.geekbench.com/v6/cpu/compare/10603669?baseline=10603787
 
-https://browser.geekbench.com/v6/cpu/compare/10603989?baseline=10603857
+multi socket: https://browser.geekbench.com/v6/cpu/compare/10603857?baseline=10603989
