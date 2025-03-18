@@ -292,3 +292,6 @@ The Linux Plumbers Conference 2024 had a micro-conference related to sched-ext, 
 Additionally, there was Andrea Righi's talk [Crafting a Linux kernel scheduler that runs in user-space using Rust](https://lpc.events/event/18/contributions/1723/) in the _LPC Refereed Track_.
 
 The whole sched-ext micro-conference has been summed up quite nicely by Jonathan Corbet in his [LWN article](https://lwn.net/SubscriberLink/991205/deed0c808397b420/).
+
+### [SRECon EMEA 2024] Scheduling at Scale: eBPF Schedulers with Sched_ext
+- [SRECon talk](https://www.usenix.org/conference/srecon24emea/presentation/hodges) by @hodgesds
