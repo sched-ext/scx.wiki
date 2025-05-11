@@ -256,6 +256,8 @@ Blogs
 - [Jonathan Corbet's short introduction](https://lwn.net/Articles/922405/) and [What's scheduled for sched_ext](https://lwn.net/Articles/974387/) by Daroc Alden, both at LWN
 - [Johannes Bechberger](https://mostlynerdless.de)'s blog post [Hello eBPF: Writing a Linux scheduler in Java with eBPF (15)](https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-writing-a-linux-scheduler-in-java-with-ebpf-15/)
 
+- [David Kiefer's short introduction](https://storage.mr-pine.de/public/sched_ext.pdf)
+
 Talk Recordings
 ---------------
 
