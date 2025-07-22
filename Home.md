@@ -257,6 +257,9 @@ Blogs
 - [David Kiefer's slightly longer introduction](https://storage.mr-pine.de/public/sched_ext.pdf)
 - [Johannes Bechberger](https://mostlynerdless.de)'s blog post [Hello eBPF: Writing a Linux scheduler in Java with eBPF (15)](https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-writing-a-linux-scheduler-in-java-with-ebpf-15/)
 
+- [Gthulhu](https://github.com/Gthulhu/Gthulhu)'s website
+  - [Development History](https://gthulhu.github.io/docs/development-history.en/)
+
 Talk Recordings
 ---------------
 
