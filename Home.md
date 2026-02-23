@@ -103,7 +103,7 @@ int BPF_STRUCT_OPS(sched_enqueue, struct task_struct *p, u64 enq_flags) {
     // scheduler, which assigns every task the same time slice all the time
     // The base time slice is 5_000_000ns or 5ms
     u64 slice = 5000000u / scx_bpf_dsq_nr_queued(SHARED_DSQ_ID);
-    scx_bpf_dispatch(p, SHARED_DSQ_ID, slice, enq_flags);
+    scx_bpf_dsq_insert(p, SHARED_DSQ_ID, slice, enq_flags);
     return 0;
 }
 
